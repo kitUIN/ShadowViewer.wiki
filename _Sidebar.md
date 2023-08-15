@@ -4,6 +4,6 @@
   * [构建项目](https://github.com/kitUIN/ShadowViewer/wiki/%E6%9E%84%E5%BB%BA%E9%A1%B9%E7%9B%AE)
   * 项目结构
   * 编写插件
-    * 插件规范
+    * [插件规范](https://github.com/kitUIN/ShadowViewer/wiki/%E6%8F%92%E4%BB%B6%E8%A7%84%E8%8C%83)
   * 调试插件
   * 发布插件
