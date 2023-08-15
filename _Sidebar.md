@@ -1,6 +1,6 @@
 * [安装](https://github.com/kitUIN/ShadowViewer/wiki)
 
-* [插件开发]()
+* [插件开发](https://github.com/kitUIN/ShadowViewer/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91)
   * [创建项目](https://github.com/kitUIN/ShadowViewer/wiki/%E5%88%9B%E5%BB%BA%E9%A1%B9%E7%9B%AE)
   * 项目结构
   * 编写插件
