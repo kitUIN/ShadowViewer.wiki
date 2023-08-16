@@ -8,4 +8,4 @@
     * [插件API](https://github.com/kitUIN/ShadowViewer/wiki/%E6%8F%92%E4%BB%B6API)
     * [应用事件](https://github.com/kitUIN/ShadowViewer/wiki/%E5%BA%94%E7%94%A8%E4%BA%8B%E4%BB%B6)
   * 调试插件
-  * 发布插件
+  * [发布插件](https://github.com/kitUIN/ShadowViewer/wiki/%E5%8F%91%E5%B8%83%E6%8F%92%E4%BB%B6)
